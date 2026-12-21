@@ -4,6 +4,8 @@ A single button next to **Share** on desktop YouTube. Click it and paste the vid
 
 No account, subscription, AI service or settings. The button uses English, Russian or Spanish to match YouTube, with English as the fallback.
 
+![Copy transcript button in the video action row](store/preview.png)
+
 ## Install from source
 
 1. Download and unzip [the project](https://github.com/stefantapu/copy-youtube-transcript/archive/refs/heads/main.zip).
@@ -29,7 +31,7 @@ npm test
 npm run build
 ```
 
-The build renders icons and writes a Chrome Web Store ZIP into `dist/`. Reload the unpacked extension and refresh YouTube after edits.
+The build renders icons and writes a Chrome Web Store ZIP into `dist/`. Reload the unpacked extension and refresh YouTube after edits. Run `node scripts/store.mjs` to regenerate the store artwork.
 
 For a live check, copy from a video with its description collapsed. Paste into a text editor, compare both ends with YouTube’s transcript, then repeat with the panel already open. Navigate to another video and verify the button appears only once.
 

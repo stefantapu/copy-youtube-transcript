@@ -1,0 +1,13 @@
+{
+  "name": "copy-youtube-transcript",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.3",
+    "jsdom": "^29.0.2",
+    "sharp": "^0.35.5"
+  }
+}

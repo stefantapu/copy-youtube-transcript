@@ -1,0 +1,42 @@
+#cyt-copy {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  padding: 0;
+  margin-inline-start: 8px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  color: #0f0f0f;
+  background: rgba(0,0,0,.05);
+  cursor: pointer;
+}
+html[dark] #cyt-copy {
+  color: #f1f1f1;
+  background: rgba(255,255,255,.1);
+}
+#cyt-copy:hover { background: rgba(0,0,0,.12); }
+html[dark] #cyt-copy:hover { background: rgba(255,255,255,.2); }
+#cyt-copy:active { opacity: .8; }
+#cyt-copy:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+#cyt-copy[aria-busy=true] { cursor: progress; }
+#cyt-copy[aria-busy=true] svg { animation: cyt-spin 1s linear infinite; }
+@keyframes cyt-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  #cyt-copy[aria-busy=true] svg { animation: none; }
+}
+#cyt-status {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  font: 500 13px/18px Roboto, Arial, sans-serif;
+  background: #505050;
+  color: white;
+  pointer-events: none;
+  max-width: calc(100vw - 48px);
+  text-align: center;
+}
